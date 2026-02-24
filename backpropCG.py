@@ -47,7 +47,7 @@ def backProp(cg, DuFncs, uVals):
     BList = np.zeros(noNodes)
     BList[noNodes-1] = 1
 
-    ### <--- START OF YOUR CODE
+    ### <--- START OF YOUR 
     
     # Start backpropagation from the output node (last node)
     # The derivative of the output with respect to itself is 1

@@ -21,7 +21,7 @@ def defineCG():
     cg.add_edge(3, 5)  # u3 -> u5
     cg.add_edge(4, 6)  # u4 -> u6
     cg.add_edge(5, 6)  # u5 -> u6
-    ### END OF YOUR CODE --->
+    ### END OF YOUR CODE
 
     return cg
 
