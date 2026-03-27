@@ -50,3 +50,6 @@ def test_SecondTest():
 
   assert(hf.AlmostEqual(BList[0], D0(uInput[0], uInput[1]),6))
   assert(hf.AlmostEqual(BList[1], D1(uInput[0], uInput[1]),6))
+
+  # Get
+

@@ -30,3 +30,5 @@ def test_node5Parents():
 def test_node6Parents():
   cf = uf.defineCG()
   assert(cf.get_parents(6)==[4,5])
+
+# Get

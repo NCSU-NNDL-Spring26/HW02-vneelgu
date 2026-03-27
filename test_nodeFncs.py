@@ -10,3 +10,4 @@ def test_u2():
 def test_u6():
   assert(uf.u6([1,2])==5)
   assert(uf.u6([3,4])==25)
+# Get

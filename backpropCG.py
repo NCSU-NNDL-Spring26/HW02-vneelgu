@@ -13,7 +13,7 @@ def forwardProp(cg, uFncs, uInputs):
         A list of computed values for each node in the computational graph.
     """
 
-    # Get the total number of nodes in the graph
+    # Get the total number of nodes in the
     noNodes = cg.get_noNodes()
 
     # Initialize a list of all values on the 

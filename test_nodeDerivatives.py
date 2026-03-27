@@ -12,3 +12,4 @@ def test_Du6():
   assert(hf.AlmostEqual(uf.Du6([2,3],0), 4, 3))
   assert(hf.AlmostEqual(uf.Du6([2,3],1), 6, 3))
   assert(hf.AlmostEqual(uf.Du6([2,3],2), 0, 3))
+# Get
